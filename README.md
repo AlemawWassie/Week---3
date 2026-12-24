@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 pyt# Spam Filter: Build It, Then Break It
 
@@ -49,3 +50,6 @@ The character model scored **99.3% accuracy, 99.1% precision and 95.5% recall** 
 
 ## What I learned
 A high test score does not mean a filter is hard to fool. Counting words or characters finds patterns but does not understand meaning.
+=======
+# Week---3
+>>>>>>> b8a4674da67ee1fa231561e068af4a0eb0a78b3a
